@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lordhaggeu.github.io/portal-fishingslots-com/sitemap.xml
